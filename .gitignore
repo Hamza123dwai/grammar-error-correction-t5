@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# Data & model artifacts (too large for git - download them instead)
+data/raw/
+datasets/
+runs/
+outputs/
+checkpoints/
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+*.zip
+*.rar
+*.7z
+*.tar*
+*.xz
+
+# Secrets
+kaggle.json
+*.pem
+secrets.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

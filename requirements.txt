@@ -1,0 +1,10 @@
+transformers
+datasets
+evaluate
+sentencepiece
+accelerate
+sacrebleu
+torch
+pandas
+tqdm
+gradio
